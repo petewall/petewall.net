@@ -48,7 +48,7 @@ jobs:
 
       - name: Post TODO reminder
         if: steps.todos.outputs.has_todos == 'true'
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4
         with:
           header: todo-check
           message: |
@@ -61,7 +61,7 @@ jobs:
 
       - name: Clear TODO reminder
         if: steps.todos.outputs.has_todos != 'true'
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4
         with:
           header: todo-check
           hide_and_recreate: true
