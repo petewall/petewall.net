@@ -58,7 +58,7 @@ jobs:
 
       - name: Post draft reminder
         if: steps.drafts.outputs.has_drafts == 'true'
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4
         with:
           header: draft-check
           message: |
@@ -71,7 +71,7 @@ jobs:
 
       - name: Clear draft reminder
         if: steps.drafts.outputs.has_drafts != 'true'
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4
         with:
           header: draft-check
           hide_and_recreate: true

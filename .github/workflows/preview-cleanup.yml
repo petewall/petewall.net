@@ -71,7 +71,7 @@ jobs:
             echo "No stale preview directories found."
           fi
 
-      - uses: marocchino/sticky-pull-request-comment@v3
+      - uses: marocchino/sticky-pull-request-comment@v4
         if: github.event_name == 'pull_request'
         with:
           header: preview
